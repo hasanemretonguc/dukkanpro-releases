@@ -42,8 +42,8 @@ if (/Android|iPhone|iPad|Mobile/.test(ua) || (/Macintosh/.test(ua) && navigator.
 <p style="padding-top:10px">Bu telefonu bağlamak için bilgisayarda <b>Ayarlar › Cihazlar</b>’ı aç, çıkan QR kodu okut.</p>
 </main>
 <script>
-// the download goes on while the next page tells what Windows will ask
-document.getElementById('indir').addEventListener('click', function () { setTimeout(function () { location.href = 'indirildi.html'; }, 1200); });
+// the next page tells what Windows will ask; it starts the download itself, so that leaving this page cannot stop it
+document.getElementById('indir').addEventListener('click', function (e) { e.preventDefault(); location.href = 'indirildi.html#indir'; });
 document.getElementById('kopyala').addEventListener('click', function () {
   var says = this.querySelector('span'), link = 'https://hasanemretonguc.github.io/dukkanpro-releases/';
   navigator.clipboard.writeText(link).then(function () { says.textContent = 'Kopyalandı'; }, function () { says.textContent = 'Kopyalanamadı, adresi elle yaz'; });
