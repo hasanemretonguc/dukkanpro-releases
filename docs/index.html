@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DükkanPro: oto sanayi esnafının araç, iş ve para defteri</title>
+<meta name="description" content="Oto sanayi esnafı için araç, iş ve para defteri. Dükkânın Windows bilgisayarına kurulur.">
+<meta property="og:title" content="DükkanPro">
+<meta property="og:description" content="Oto sanayi esnafı için araç, iş ve para defteri. Dükkânın Windows bilgisayarına kurulur.">
+<meta property="og:image" content="https://hasanemretonguc.github.io/dukkanpro-releases/files/uygulama.png">
+<link rel="icon" href="files/dukkanpro.ico">
+<link rel="stylesheet" href="files/sayfa.css">
+</head>
+<body>
+<script>
+// a phone cannot run the setup program: it gets the way to the shop's computer instead (an iPad says it is a Mac)
+var ua = navigator.userAgent;
+if (/Android|iPhone|iPad|Mobile/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) document.documentElement.className = 'is-phone';
+</script>
+<nav class="nav"><a class="logo" href="./">DükkanPro</a><a href="indirildi.html">Kurulum yardımı</a></nav>
+<main class="pc hero">
+<div>
+<h1>Dükkânın bütün işi tek kâğıtta</h1>
+<p class="lead">Oto sanayi esnafı için araç, iş ve para defteri.</p>
+<a class="btn pri" id="indir" href="https://github.com/hasanemretonguc/dukkanpro-releases/releases/download/v0.2.1/DukkanPro-Kurulum-0.2.1.exe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-4.5l5 5 5-5M4 20h16"/></svg>Windows için indir</a>
+<p class="mut" style="margin-top:14px">201 MB · Windows 10 ve 11 · sürüm 0.2.1</p>
+<ul class="facts"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3zM9 20h6M12 16v4"/></svg>Kayıtlar kendi bilgisayarında durur</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>İnternet kesilse de çalışır</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v18H7zM11 18h2"/></svg>Ustaların telefonu da bağlanır</li></ul>
+</div>
+<div class="shot"><img src="files/uygulama.png" width="1440" height="900" alt="DükkanPro’nun iş ekranı: solda dükkândaki araçlar, ortada açık iş ve alınan para"></div>
+</main>
+<main class="phone">
+<span class="logo" style="font-size:20px;font-weight:800;letter-spacing:-.035em">DükkanPro</span>
+<h1>Bunu dükkândaki bilgisayarda aç</h1>
+<p style="font-size:17px;font-weight:600;margin-top:10px">Oto sanayi esnafının araç, iş ve para defteri.</p>
+<p style="margin-top:8px">Önce dükkânın <b>Windows bilgisayarına</b> kurulur. Telefonlar sonra ona bağlanır.</p>
+<a class="btn pri" style="margin-top:22px" href="https://wa.me/?text=https%3A%2F%2Fhasanemretonguc.github.io%2Fdukkanpro-releases%2F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>WhatsApp’tan kendine gönder</a>
+<p class="mut" style="margin-top:8px;font-size:15px">Sonra bilgisayarda WhatsApp’ı açıp linke bas.</p>
+<button class="btn" id="kopyala" style="margin-top:10px" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><span aria-live="polite">Linki kopyala</span></button>
+<h2 class="sec" style="margin-top:26px;letter-spacing:0">Ya da bilgisayarda bunu yaz</h2>
+<p class="addr">hasanemretonguc.github.io/<wbr>dukkanpro-releases</p>
+<h2 class="sec" style="margin-top:22px;letter-spacing:0">Dükkân zaten kurulu mu?</h2>
+<p style="padding-top:10px">Bu telefonu bağlamak için bilgisayarda <b>Ayarlar › Cihazlar</b>’ı aç, çıkan QR kodu okut.</p>
+</main>
+<script>
+// the download goes on while the next page tells what Windows will ask
+document.getElementById('indir').addEventListener('click', function () { setTimeout(function () { location.href = 'indirildi.html'; }, 1200); });
+document.getElementById('kopyala').addEventListener('click', function () {
+  var says = this.querySelector('span'), link = 'https://hasanemretonguc.github.io/dukkanpro-releases/';
+  navigator.clipboard.writeText(link).then(function () { says.textContent = 'Kopyalandı'; }, function () { says.textContent = 'Kopyalanamadı, adresi elle yaz'; });
+});
+</script>
+</body>
+</html>
