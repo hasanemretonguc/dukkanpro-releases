@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DükkanPro: oto sanayi esnafının araç, iş ve para defteri</title>
-<meta name="description" content="Oto sanayi esnafı için araç, iş ve para defteri. Dükkânın Windows bilgisayarına kurulur.">
-<meta property="og:title" content="DükkanPro">
-<meta property="og:description" content="Oto sanayi esnafı için araç, iş ve para defteri. Dükkânın Windows bilgisayarına kurulur.">
+<title>DükkanPro: oto servis programı</title>
+<meta name="description" content="Oto sanayi dükkânı için servis programı: gelen araba, yapılan iş, takılan parça, kalan veresiye. Windows bilgisayara kurulur.">
+<meta property="og:title" content="DükkanPro, oto servis programı">
+<meta property="og:description" content="Oto sanayi dükkânı için servis programı: gelen araba, yapılan iş, takılan parça, kalan veresiye. Windows bilgisayara kurulur.">
 <meta property="og:image" content="https://hasanemretonguc.github.io/dukkanpro-releases/files/uygulama.png">
 <link rel="icon" href="files/dukkanpro.ico">
 <link rel="stylesheet" href="files/sayfa.css">
@@ -17,36 +17,38 @@
 var ua = navigator.userAgent;
 if (/Android|iPhone|iPad|Mobile/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) document.documentElement.className = 'is-phone';
 </script>
-<nav class="nav"><a class="logo" href="./">DükkanPro</a><a href="indirildi.html">Kurulum yardımı</a></nav>
-<main class="pc hero">
-<div>
-<h1>Dükkânın bütün işi tek kâğıtta</h1>
-<p class="lead">Oto sanayi esnafı için araç, iş ve para defteri.</p>
-<a class="btn pri" id="indir" href="https://github.com/hasanemretonguc/dukkanpro-releases/releases/download/v0.2.1/DukkanPro-Kurulum-0.2.1.exe"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m-5-4.5l5 5 5-5M4 20h16"/></svg>Windows için indir</a>
-<p class="mut" style="margin-top:14px">201 MB · Windows 10 ve 11 · sürüm 0.2.1</p>
-<ul class="facts"><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18v11H3zM9 20h6M12 16v4"/></svg>Kayıtlar kendi bilgisayarında durur</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h12v9H6zM8.5 11V8a3.5 3.5 0 0 1 7 0v3"/></svg>İnternet kesilse de çalışır</li><li><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10v18H7zM11 18h2"/></svg>Ustaların telefonu da bağlanır</li></ul>
-</div>
-<div class="shot"><img src="files/uygulama.png" width="1440" height="900" alt="DükkanPro’nun iş ekranı: solda dükkândaki araçlar, ortada açık iş ve alınan para"></div>
-</main>
-<main class="phone">
-<span class="logo" style="font-size:20px;font-weight:800;letter-spacing:-.035em">DükkanPro</span>
-<h1>Bunu dükkândaki bilgisayarda aç</h1>
-<p style="font-size:17px;font-weight:600;margin-top:10px">Oto sanayi esnafının araç, iş ve para defteri.</p>
-<p style="margin-top:8px">Önce dükkânın <b>Windows bilgisayarına</b> kurulur. Telefonlar sonra ona bağlanır.</p>
-<a class="btn pri" style="margin-top:22px" href="https://wa.me/?text=https%3A%2F%2Fhasanemretonguc.github.io%2Fdukkanpro-releases%2F"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>WhatsApp’tan kendine gönder</a>
-<p class="mut" style="margin-top:8px;font-size:15px">Sonra bilgisayarda WhatsApp’ı açıp linke bas.</p>
-<button class="btn" id="kopyala" style="margin-top:10px" type="button"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 6 0l3-3a4 4 0 0 0-6-6l-1 1M14 10a4 4 0 0 0-6 0l-3 3a4 4 0 0 0 6 6l1-1"/></svg><span aria-live="polite">Linki kopyala</span></button>
-<h2 class="sec" style="margin-top:26px;letter-spacing:0">Ya da bilgisayarda bunu yaz</h2>
-<p class="addr">hasanemretonguc.github.io/<wbr>dukkanpro-releases</p>
-<h2 class="sec" style="margin-top:22px;letter-spacing:0">Dükkân zaten kurulu mu?</h2>
-<p style="padding-top:10px">Bu telefonu bağlamak için bilgisayarda <b>Ayarlar › Cihazlar</b>’ı aç, çıkan QR kodu okut.</p>
-</main>
+<header class="hd"><a class="logo" href="./">DükkanPro<small>Oto servis programı</small></a><a href="indirildi.html">Kurulum yardımı</a></header>
+<section class="hero"><div class="hg"><div><p class="nm">Oto sanayi dükkânları için</p><h1>“Haftaya veririm usta” diyeni DükkanPro unutmaz</h1><p class="s">Gelen arabayı, taktığın parçayı, kalan parayı yaz. Soran olunca ekrana bak, söyle.</p><div class="pc"><a class="btn indir" href="https://github.com/hasanemretonguc/dukkanpro-releases/releases/download/v0.2.1/DukkanPro-Kurulum-0.2.1.exe">Bilgisayara indir</a><p class="meta">201 MB, Windows 10 ve 11, sürüm 0.2.1</p></div>
+<div class="ph"><a class="btn" href="https://wa.me/?text=https%3A%2F%2Fhasanemretonguc.github.io%2Fdukkanpro-releases%2F">Linki kendime gönder</a><p class="meta">DükkanPro dükkândaki Windows bilgisayara kurulur. WhatsApp açılır, linki kendine at, bilgisayarda bas.</p><button class="kop" type="button" aria-live="polite">Linki kopyala</button><details><summary>Dükkânda kurulu mu? Bu telefonu bağla</summary><p>Bilgisayarda <b>Ayarlar › Cihazlar</b>’ı aç, <b>Eşleştirme QR üret</b>’e bas. Çıkan kare kodu bu telefonla okut, bilgisayardan onayla.</p></details></div></div>
+<div class="demo k0" aria-label="Örnek iş: 34 DN 166 gelir, iki iş yazılır, bin lira alınır, 920 lira kalır, fiş gönderilir" role="img"><div class="mon"><div class="scr"><div class="empty">Araba bekleniyor</div>
+<div class="ph1 in a1"><span class="plate"><i>TR</i><span>34 DN 166</span></span><div><b>Spark</b>Mehmet Demir</div></div><div class="st in a1"><span class="y">Yeni</span><span class="t">Tamirde</span><span class="p">Parça bekliyor</span><span class="h">Hazır</span></div>
+<div class="ln in a2"><span>Rot başı, 2 adet</span><b>1.040 ₺</b></div><div class="ln in a3"><span>Rot ayarı</span><b>880 ₺</b></div>
+<div class="pay in a1"><div class="al in a4">1.000 ₺ nakit alındı</div><div class="kl"><div>Kalan<b class="num">0 ₺</b></div><span class="vr in a4">Veresiye yazıldı</span></div><div class="bt"><span class="nk">Nakit</span><span>Kart</span><span>Havale</span></div></div></div></div>
+<div class="tf"><div><div class="pn cam p1x"><svg viewBox="0 0 202 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="202" height="440" fill="#59636b"/><path d="M-30 150Q101 120 232 150V330H-30Z" fill="#b9c0c4"/><path d="M-30 178H232" stroke="#8b9499" stroke-width="3"/><rect x="-10" y="160" width="46" height="34" rx="6" fill="#a3222a"/><rect x="166" y="160" width="46" height="34" rx="6" fill="#a3222a"/><rect x="-30" y="292" width="262" height="40" fill="#3a4248"/><rect x="28" y="218" width="146" height="38" rx="4" fill="#fff" stroke="#111" stroke-width="2.5"/><rect x="29.500" y="219.500" width="17" height="35" fill="#1D4ED8"/><text x="110" y="248" text-anchor="middle" font-family="BC" font-weight="600" font-size="31" fill="#111">34 DN 166</text><path d="M16 224V206H34M168 206H186V224M186 250V268H168M34 268H16V250" fill="none" stroke="#ffd21f" stroke-width="5"/></svg><div class="ray"></div><p>34 DN 166 okundu</p></div><div class="pn p2x"><h3>34 DN 166</h3><div class="fld ty"></div><div class="fld fy"></div><div class="ek">Ekle</div></div><div class="pn p3x"><h3>34 DN 166</h3><div class="big">Kalan<b class="num">920 ₺</b><p style="margin-top:12px">Mehmet Demir, veresiye</p></div><div class="ek" style="position:absolute;left:0;right:0;bottom:12px">Fişi gönder</div></div>
+<div class="pn cht p4x"><h3>Mehmet Demir</h3><div class="bb"><b>34 DN 166 fişi</b><br>Rot başı 1.040&nbsp;₺<br>Rot ayarı 880&nbsp;₺<br>Alınan 1.000&nbsp;₺<br><b>Kalan 920 ₺</b></div><div class="bb lf">Eyvallah usta, haftaya ordayım</div></div></div></div></div></div>
+<div class="tabs"><button type="button"><b>Araba geldi</b>Plakaya telefonu tut, o yazar</button><button type="button"><b>Usta yazıyor</b>Taktığını eklesin, hesabı o toplar</button><button type="button"><b>“Gerisi haftaya usta”</b>Yaz, kalan borcu o hatırlar</button><button type="button"><b>“Fişi atar mısın?”</b>WhatsApp’tan yolla, bitti</button><button type="button" class="du"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path class="i1" d="M6 5h4v14H6zM14 5h4v14h-4z"/><path class="i2" d="M7 4l13 8-13 8z" style="display:none"/></svg><span>Durdur</span></button></div></section>
+<section class="sec say"><h2>Müşteri sorar, sen ekrana bakar söylersin</h2><div class="qs"><div><p class="b1">Usta araba hazır mı?</p><div class="pr"><span class="plate"><i>TR</i><span>06 KL 5803</span></span><span>S60, Çelik Otomotiv</span><b><em></em>Hazır</b></div><p class="b2">Hazır abi, gel al</p></div><div><p class="b1">Geçen ne yapmıştık buna?</p><div class="pr"><span>Yağ + filtre bakımı<small>26 Aralık</small></span><b>2.450 ₺</b></div><p class="b2">Yağıyla filtresi değişti</p></div><div><p class="b1">Benim borç neydi?</p><div class="pr"><span>Kalan<small>1.000 ₺ nakit alındı</small></span><b class="bg">1.450 ₺</b></div><p class="b2">Bin verdin, 1.450 kaldı</p></div><div><p class="b1">Haftaya versem olur mu?</p><div class="pr"><span>Çelik Otomotiv<small>Veresiye, haftaya</small></span><b class="bg vt">1.450 ₺</b></div><p class="b2">Olur, yazdım buraya</p></div></div></section>
+<section class="ic"><div><h2>Hepsi içinde</h2><div class="pc"><a class="btn indir" href="https://github.com/hasanemretonguc/dukkanpro-releases/releases/download/v0.2.1/DukkanPro-Kurulum-0.2.1.exe">Bilgisayara indir</a></div><div class="ph"><a class="btn" href="https://wa.me/?text=https%3A%2F%2Fhasanemretonguc.github.io%2Fdukkanpro-releases%2F">Linki kendime gönder</a></div></div><ul><li>Kayıtların kendi bilgisayarında durur</li><li>İnternet gitse de çalışır</li><li>Rafta balata kaldı mı, kalkmadan bakarsın</li><li>Akşam kasaya ne girmiş, görürsün</li><li>Müşteri fiyat sorunca teklifi yazıp atarsın</li><li>Usta telefondan yazar, sen bilgisayardan görürsün<small>Kurunca bilgisayarda kare kod çıkar. Ustanın Android telefonuyla okut, bilgisayardan onayla.</small></li></ul></section>
+<footer class="foot"><span>Ekranlardaki plaka ve adlar örnektir.</span><a href="indirildi.html">Kurulum yardımı</a></footer>
+<script>(function(){var H=document.documentElement;H.classList.add('js');var D=document.querySelector('.demo'),HR=document.querySelector('.hero'),B=[].slice.call(document.querySelectorAll('.tabs button:not(.du)')),U=document.querySelector('.du'),N=document.querySelector('.scr .num'),T=[4200, 5200, 4800, 5600],tm=[],k=0,run=true;
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function yaz(n){N.textContent=n.toLocaleString('tr-TR')+' ₺'}
+function say(a,b,w){tm.push(setTimeout(function(){var t0=performance.now();(function r(t){var x=Math.min(1,(t-t0)/500);yaz(Math.round(a+(b-a)*(1-Math.pow(1-x,3))));if(x<1)requestAnimationFrame(r)})(t0)},w))}
+function tus(s,q,w){var e=document.querySelector(q);e.textContent='';for(var i=0;i<s.length;i++)(function(i){tm.push(setTimeout(function(){e.textContent=s.slice(0,i+1)},w+i*45))})(i)}
+function git(n,still){tm.forEach(clearTimeout);tm=[];k=n;if(n==1&&!still){D.className='demo k0 sil';void D.offsetWidth}D.className='demo k'+n;B.forEach(function(b,i){b.classList.toggle('on',i==n-1);b.setAttribute('aria-pressed',i==n-1)});HR.style.setProperty('--t',T[n-1]+'ms');
+var son=[0,0,1920,920,920][n];if(still||calm){yaz(son);document.querySelector('.ty').textContent='Rot ayarı';document.querySelector('.fy').textContent='880 ₺';return}
+yaz([0,0,0,1920,920][n]);if(n==2){tus('Rot başı','.ty',50);tus('1.040 ₺','.fy',420);say(0,1040,1000);tus('Rot ayarı','.ty',1300);tus('880 ₺','.fy',1800);say(1040,1920,2400)}if(n==3)say(1920,920,1000);
+if(run)tm.push(setTimeout(function(){git(n%4+1)},T[n-1]))}
+function dur(v){run=v;HR.classList.toggle('play',v);U.querySelector('span').textContent=v?'Durdur':'Oynat';U.querySelector('.i1').style.display=v?'':'none';U.querySelector('.i2').style.display=v?'none':''}
+dur(!calm);git(calm?3:1,calm);B.forEach(function(b,i){b.onclick=function(){dur(false);git(i+1)}});U.onclick=function(){dur(!run);git(run?k:k,!run)};
+new IntersectionObserver(function(e){if(!run)return;if(e[0].isIntersecting)git(k||1);else tm.forEach(clearTimeout)}).observe(D);
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');o.unobserve(e.target)}})},{threshold:.35});document.querySelectorAll('.qs>div').forEach(function(q){o.observe(q)})})()</script>
 <script>
 // the next page tells what Windows will ask; it starts the download itself, so that leaving this page cannot stop it
-document.getElementById('indir').addEventListener('click', function (e) { e.preventDefault(); location.href = 'indirildi.html#indir'; });
-document.getElementById('kopyala').addEventListener('click', function () {
-  var says = this.querySelector('span'), link = 'https://hasanemretonguc.github.io/dukkanpro-releases/';
-  navigator.clipboard.writeText(link).then(function () { says.textContent = 'Kopyalandı'; }, function () { says.textContent = 'Kopyalanamadı, adresi elle yaz'; });
+document.querySelectorAll('.indir').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); location.href = 'indirildi.html#indir'; }); });
+document.querySelector('.kop').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText('https://hasanemretonguc.github.io/dukkanpro-releases/').then(function () { b.textContent = 'Kopyalandı'; }, function () { b.textContent = 'Kopyalanamadı, WhatsApp’tan gönder'; });
 });
 </script>
 </body>
